@@ -1,0 +1,21 @@
+{
+  "name": "flytbase-live-incident-response",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FlytBase Live Incident Response Platform - Real-time multi-organization emergency coordination workspace",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"cyan,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "migrate": "npm --prefix backend run migrate",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:backend": "npm --prefix backend test",
+    "test:frontend": "npm --prefix frontend test",
+    "test:e2e": "npx playwright test --config=tests/playwright.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "concurrently": "^9.1.2"
+  }
+}

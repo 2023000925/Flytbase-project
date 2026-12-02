@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.env
+*.db
+*.db-journal
+backend/prisma/*.db
+backend/prisma/*.db-journal
+playwright-report/
+test-results/
+coverage/
+.DS_Store
